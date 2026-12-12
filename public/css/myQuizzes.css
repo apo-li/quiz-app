@@ -1,9 +1,13 @@
 :root {
     --color-primary: #1A535C;
+    --color-primary-hover: #176477;
+
     /* --color-primary-2: #002f36; */
+    /* --color-secondary: #4ECDC4; */
 
     --color-links: #008196;
-    /* --color-secondary: #4ECDC4; */
+    --color-primary-hover: #176477;
+
     --color-bg: #F5FAF9;
     --color-bg-2: #F6F8FC;
     --color-bg-3: #F7FBFB;
@@ -118,59 +122,6 @@ tr:last-child td {
     border-bottom: none;
 }
 
-.buttons-container {
-    overflow: visible;
-    display: flex;
-    justify-content: center;
-    /* max-width: 200px; */
-    gap: 1.2rem;
-    margin-bottom: 50px;
-}
-
-.btn1 {
-    /* background-color: var(--color-btn-1); */
-    color: white;
-    background-color: var(--color-links);
-    background-color: var(--color-pr);
-
-}
-
-.btn2 {
-    /* background-color: var(--color-btn-2); */
-    /* background-color: #fad000; */
-    background-color: var(--color-pop);
-    /* box-shadow: 0 15px 45px rgba(0,0,0,0.9); */
-    /* color: var(--color-primary-2); */
-
-}
-
-.btn1,
-.btn2 {
-    padding: 20px 0px;
-    border-radius: 12px;
-    border: none;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
-    font-size: 1.2rem;
-    font-weight: 500;
-    width: 125px;
-    text-align: center;
-    /* color: var(--color-primary); */
-}
-
-.btn1:hover {
-    transition: all 0.2s ease;
-    transform: scale(1.1);
-    /* background-color: var(--color-primary); */
-
-}
-
-.btn2:hover {
-    transition: all 0.2s ease;
-    transform: scale(1.1);
-    /* background-color: #ecb911; */
-}
-
-
 .cards-container {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
@@ -269,7 +220,7 @@ h4 {
     margin-top: auto;
     /* margin-bottom: 40px; */
     display: block;
-    width: 140px;
+    /* width: 140px; */
     height: 40px;
     color: white;
     /* background-color: #515C85; */
@@ -309,6 +260,10 @@ h4 {
 .card-btn-host:hover{
     background-color: var(--color-pr);
     border-color: var(--color-pr);
+    background-color: #D4B000;
+    border-color: #D4B000;
+    color: var(--color-text);
+
 }
 
 .card-btn-host{
@@ -325,17 +280,17 @@ h4 {
 }
 
 .btn-create:hover{
-    background-color: var(--color-pr);
-    border-color: var(--color-pr);
+    background-color: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
 }
 
 .btn-create{
-    background-color: var(--color-links);
-    border-color: var(--color-links);
+    background-color: var(--color-pr);
+    border-color: var(--color-pr);
     /* color: var(--color-text); */
 
     /* color: #297483; */
-    /* font-weight: 600; */
+    font-weight: 400;
     /* background-color: #008196; */
     /* display: flex; */
     flex-direction: column;
